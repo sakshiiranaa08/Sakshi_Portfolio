@@ -1,0 +1,68 @@
+/* Everything about projects lives here. To add a project, copy one block and change it.
+   door: 'excel' | 'tableau' | 'python'  (which entrance it appears behind) */
+const PROFILE = {
+  email: 'sakshiiranaa08@gmail.com',
+  github: 'https://github.com/sakshiiranaa08',
+  linkedin: 'https://www.linkedin.com/in/sakshi-rana-2002s',
+  tableau: 'https://public.tableau.com/app/profile/s.r2929/vizzes',
+  resume: 'assets/Sakshi_Rana_Resume.pdf'
+};
+const T = 'https://public.tableau.com/app/profile/s.r2929/viz/';
+const PROJECTS = [
+ {id:'swiggy', door:'excel', title:'Swiggy Food Data Analysis', tool:'Excel', image:'assets/dash.png',
+  link:'https://github.com/sakshiiranaa08/Swiggy-Food-Data-Analysis', linkLabel:'View on GitHub',
+  overview:'An Excel analysis of Swiggy food data, covering food pricing, restaurant ratings, food categories and geographical patterns.',
+  objective:'Turn a large food-ordering dataset into an interactive dashboard that makes pricing, rating, category and time-based patterns easy to understand.',
+  dataset:'Restaurant, location, order date, food category, price and customer rating information.',
+  tools:['Microsoft Excel','Dashboard reporting','Data visualization'],
+  cleaning:['Organised the workbook into separate raw data, analysis and dashboard sheets for structured reporting.'],
+  method:['Explored food pricing and customer rating patterns.','Compared food categories and geographical data.','Looked at time-based trends.','Built an interactive dashboard to present the key metrics.'],
+  kpis:[['Total sales','₹',53.01,'M',2],['Average rating','',4.34,'',2],['Average order value','₹',268.51,'',2],['Total orders','',197.43,'K',2]],
+  insights:['Bengaluru is the top city by sales on the dashboard.','The dashboard compares monthly, daily and weekly sales trends side by side.','Sales are split by Veg and Non-Veg food type and mapped by state.'],
+  conclusion:'The project brings raw order data into one dashboard so the main sales and rating figures can be read at a glance.'},
+ {id:'covid', door:'tableau', title:'Covid-19 India Dashboard', tool:'Tableau', image:'assets/covid.png',
+  link:T+'Covid-19Dashboard_17832309617610/Dashboard1', linkLabel:'Open on Tableau Public',
+  overview:'A Tableau dashboard on Covid-19 in India.',
+  objective:'Bring cases, testing and vaccination views for India into a single filterable screen.',
+  dataset:'Covid-19 records for India by state, with age group, gender, testing and vaccine dose fields.',
+  tools:['Tableau Public'],
+  method:['State-wise map of deaths.','Age group and gender breakdowns.','Testing labs and testing volume by state.','Vaccine doses by type and by first or second dose.','Filters for state, gender and age group.'],
+  insights:['Among the top five states for ICMR testing labs, Maharashtra has the most.','CoviShield is the largest vaccine type by doses on the dashboard.'],
+  conclusion:'The dashboard lets a viewer compare states and demographic groups from one place.'},
+ {id:'hr', door:'tableau', title:'HR Overview Dashboard', tool:'Tableau', image:'assets/hr.png',
+  link:T+'HRDashboardProject_17810941474100/HRSummary', linkLabel:'Open on Tableau Public',
+  overview:'An interactive Tableau dashboard tracking workforce metrics and trends.',
+  objective:'Give a single view of headcount, hiring, terminations, demographics and income.',
+  dataset:'Employee records with department, location, gender, age, education, performance and salary.',
+  tools:['Tableau Public'],
+  method:['Headcount overview with hiring and termination trends.','Departments and locations compared.','Gender, education, age and performance demographics.','Income by education, gender and age.','Click-to-filter and filters for gender, status, location and hire date.'],
+  kpis:[['Active employees','',7984,'',0],['Hired','',8950,'',0],['Terminated','',966,'',0]],
+  insights:['Operations is the largest department on the dashboard.','HQ accounts for 70% of the location split and branches 30%.'],
+  conclusion:'The dashboard summarises the workforce and lets a viewer filter down to the group they care about.'},
+ {id:'netflix', door:'tableau', title:'Netflix Dashboard', tool:'Tableau', image:'assets/netflix.png',
+  link:T+'netflixdashboard_17826353446080/Dashboard2', linkLabel:'Open on Tableau Public',
+  overview:'A Tableau dashboard exploring the Netflix catalogue of movies and TV shows.',
+  objective:'Show what the catalogue contains by type, rating, genre, country and year.',
+  dataset:'Netflix titles with type, rating, duration, release year, genre, country and description.',
+  tools:['Tableau Public'],
+  method:['Movie and TV show distribution.','Ratings and top 10 genres.','Titles by country on a map and by year.','Title lookup with details and description.'],
+  kpis:[['Titles','',6234,'',0],['Movies','',68,'%',0],['TV shows','',32,'%',0]],
+  insights:['Movies make up about two thirds of the titles.','The year chart rises steeply from 2016 to 2019.'],
+  conclusion:'The dashboard works both as a catalogue summary and as a lookup for a single title.'},
+ {id:'pandas', door:'python', title:'Data Cleaning Using Pandas', tool:'Python', image:'assets/logo_py.png',
+  link:'#python', linkLabel:'Open the notebook',
+  overview:'A Jupyter notebook that cleans a sales dataset with pandas and analyses it.',
+  objective:'Apply data cleaning operations to a dataset and perform data analysis over it.',
+  dataset:'A practice sales dataset of 152 records and 8 columns: order ID, product, category, quantity, unit price, payment mode, customer rating and city.',
+  tools:['Python','pandas','Matplotlib','Seaborn','scikit-learn','Jupyter Notebook'],
+  cleaning:['Checked and highlighted null values.','Compared dropna() with fillna() and filled payment mode, city and rating.','Trimmed extra spaces and applied title case to text columns.','Found and removed duplicate rows.','Renamed Customer_Rating to Rating and added a Revenue column.'],
+  method:['Filtering and group-by aggregation.','Descriptive statistics, correlation and a pivot table.','Charts with Matplotlib and Seaborn.','Linear regression with one and two input variables.'],
+  kpis:[['Records','',152,'',0],['Duplicate rows removed','',2,'',0],['R² with quantity only','',0.11,'',2],['R² with quantity and price','',0.82,'',2]],
+  insights:['Quantity alone explains revenue weakly (R² about 0.11).','Adding unit price raises R² to about 0.82.','Electronics brings in far more revenue than Accessories.'],
+  conclusion:'Revenue in this dataset depends on both quantity and unit price.'}
+];
+const DOORS = [
+ {id:'excel', name:'The Analytics Room', label:'ENTRANCE 1 · EXCEL', logo:'assets/logo_xl.png'},
+ {id:'tableau', name:'The Visualization Portal', label:'ENTRANCE 2 · TABLEAU', logo:'assets/logo_tab.png'},
+ {id:'python', name:'The Data Vault', label:'ENTRANCE 3 · PYTHON · SQL', logo:'assets/logo_py.png'}
+];
